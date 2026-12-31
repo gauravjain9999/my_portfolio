@@ -816,6 +816,20 @@ button:focus-visible {
   font-size: 12px;
 }
 
+.certificate-link {
+  display: inline-flex;
+  margin-top: 10px;
+  align-items: center;
+  gap: 5px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.certificate-link:hover {
+  text-decoration: underline;
+}
+
 .education {
   display: grid;
   margin-top: 32px;

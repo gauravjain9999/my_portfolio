@@ -13,6 +13,8 @@ const required = [
   "VITE_LINKEDIN_CONTACT_URL",
   "VITE_GITHUB_CONTACT_URL",
   "VITE_KEEP_NOTES_URL",
+  "VITE_ANGULAR_CERTIFICATE_URL",
+  "VITE_JAVASCRIPT_CERTIFICATE_URL",
 ];
 
 export default defineConfig(({ mode }) => {
